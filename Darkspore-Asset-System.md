@@ -8,7 +8,7 @@ This document describes, from a reverse-engineering perspective, how the Darkspo
 - uses `TypeDesc` / `FieldDesc` metadata to interpret those blobs,
 - and ensures compatibility between the executable and asset files via layout hashes (`typeCrc`).
 
-The goal is to replicate the original loader/parser logic **exactly** in an external tool or parser.
+The goal is to replicate the original loader/parser logic **exactly** on ReCap Parser.
 
 ---
 
